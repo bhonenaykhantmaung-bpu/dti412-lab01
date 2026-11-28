@@ -1,0 +1,5 @@
+<h2>Dashboard</h2>
+{% for message in messages %}<p>{{ message }}</p>{% endfor %}
+<p>Logged in as: <strong>{{ user.username }}</strong></p>
+<p><a href="{% url 'lecturer_dashboard' %}">Go to Lecturer Dashboard</a></p>
+<p><a href="{% url 'logout' %}">Logout</a></p>
